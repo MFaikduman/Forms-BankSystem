@@ -1,0 +1,14 @@
+C:\Users\DUMAN\Desktop\230601024_MuhammetFaikDuman_Odev2\bin\Debug\net9.0-windows\BankaOtomasyonu.exe
+C:\Users\DUMAN\Desktop\230601024_MuhammetFaikDuman_Odev2\bin\Debug\net9.0-windows\BankaOtomasyonu.deps.json
+C:\Users\DUMAN\Desktop\230601024_MuhammetFaikDuman_Odev2\bin\Debug\net9.0-windows\BankaOtomasyonu.runtimeconfig.json
+C:\Users\DUMAN\Desktop\230601024_MuhammetFaikDuman_Odev2\bin\Debug\net9.0-windows\BankaOtomasyonu.dll
+C:\Users\DUMAN\Desktop\230601024_MuhammetFaikDuman_Odev2\bin\Debug\net9.0-windows\BankaOtomasyonu.pdb
+C:\Users\DUMAN\Desktop\230601024_MuhammetFaikDuman_Odev2\obj\Debug\net9.0-windows\BankaOtomasyonu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DUMAN\Desktop\230601024_MuhammetFaikDuman_Odev2\obj\Debug\net9.0-windows\BankaOtomasyonu.AssemblyInfoInputs.cache
+C:\Users\DUMAN\Desktop\230601024_MuhammetFaikDuman_Odev2\obj\Debug\net9.0-windows\BankaOtomasyonu.AssemblyInfo.cs
+C:\Users\DUMAN\Desktop\230601024_MuhammetFaikDuman_Odev2\obj\Debug\net9.0-windows\BankaOtomasyonu.csproj.CoreCompileInputs.cache
+C:\Users\DUMAN\Desktop\230601024_MuhammetFaikDuman_Odev2\obj\Debug\net9.0-windows\BankaOtomasyonu.dll
+C:\Users\DUMAN\Desktop\230601024_MuhammetFaikDuman_Odev2\obj\Debug\net9.0-windows\refint\BankaOtomasyonu.dll
+C:\Users\DUMAN\Desktop\230601024_MuhammetFaikDuman_Odev2\obj\Debug\net9.0-windows\BankaOtomasyonu.pdb
+C:\Users\DUMAN\Desktop\230601024_MuhammetFaikDuman_Odev2\obj\Debug\net9.0-windows\BankaOtomasyonu.genruntimeconfig.cache
+C:\Users\DUMAN\Desktop\230601024_MuhammetFaikDuman_Odev2\obj\Debug\net9.0-windows\ref\BankaOtomasyonu.dll
